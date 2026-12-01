@@ -1,4 +1,5 @@
 # ABC Executive Summary & Profitability Dashboard
+![Dashboard Preview](Screenshot%202026-12-01%20171739.png)
 
 ## Project Overview
 This project presents an interactive Excel-based Executive Dashboard designed to analyze business revenue, profitability, sales performance, and regional trends.
